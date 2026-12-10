@@ -1,5 +1,6 @@
 import sys, csv
-# Escobar_Armando_6902510023_Bru_Cristian_6902510029_Proyecto_Final
+
+
 try:
     from PySide6.QtWidgets import (
         QAbstractItemView,
